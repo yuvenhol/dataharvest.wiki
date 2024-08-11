@@ -1,7 +1,7 @@
 Welcome to the dataharvest wiki!
 
 ## 薅羊毛
-* 使用字节智能体，耗bing搜索羊毛
+* 使用火山引擎智能体，耗bing搜索羊毛
 
 ## 爬虫协议分析与破解
 
